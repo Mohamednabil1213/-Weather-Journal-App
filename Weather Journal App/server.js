@@ -25,4 +25,5 @@ app.post("/addWeather", (req, res) => {
     projectData.date = req.body.date;
     projectData.userResponse = req.body.userResponse;
     console.log(projectData);
+    res.json({ success: true, data: projectData });
 });
